@@ -1,0 +1,1 @@
+(ns test-proxy (:import [javax.swing JPanel])) (defn run [] (let [p (proxy [JPanel] (toString [] "Hello"))] (println (.toString p)))) (run)
